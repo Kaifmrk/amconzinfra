@@ -99,7 +99,7 @@ const CONTACT_ITEMS = [
   {
     icon: "Phone",
     label: "Phone",
-    value: "+91  8699159961",
+    value: "+91  8699159978",
     href: "tel:+917009811798",
   },
   {
