@@ -100,7 +100,7 @@ const CONTACT_ITEMS = [
     icon: "Phone",
     label: "Phone",
     value: "+91  8699159978",
-    href: "tel:+917009811798",
+    href: "tel:+918699159978",
   },
   {
     icon: "Mail",
@@ -199,7 +199,7 @@ const ContactSection = () => {
       console.error(err);
 
       setErrMsg(
-        "Network error. Please try again or call +91 7009811798 directly.",
+        "Network error. Please try again or call +91 8699159978 directly.",
       );
 
       setStatus("error");
