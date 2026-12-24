@@ -173,8 +173,6 @@ const Footer = () => {
                   icon: "Phone",
                   val: "+91 8699159978",
                   href: "tel:+918699159978",
-                  val: "+91 8699159961",
-                  href: "tel:+918699159961",
                 },
                 {
                   icon: "Mail",
